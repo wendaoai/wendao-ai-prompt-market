@@ -243,6 +243,8 @@ Copyright (c) 2026 Content Workbench. All rights reserved.
 
 ### 目录
 
+前端引擎组件（PDF、画布自动布局、Mermaid 和 3D 导演台）另见 [components/web-engines](components/web-engines/README.md)。组件 ZIP 使用独立版本目录与 tag，通过公开下载地址安装，不进入提示词离线包。
+
 ```text
 data/manifest.json            # schema v2 唯一入口
 data/catalogs/*.json          # 各类资源目录
