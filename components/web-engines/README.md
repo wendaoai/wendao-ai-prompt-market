@@ -16,3 +16,15 @@
 组件由主项目的 `content-workbench/web/scripts/build-web-engines.mjs` 构建，随后由 `prepare-web-engine-release.mjs` 生成清单。20261207-v1 在基准提交上加入独立组件许可与打包修正，主项目改动应与这批组件配套保留。相同 tag 和目录中的已发布文件保持不变；更新时新建发行目录和 tag，再同步应用的内置清单。
 
 此目录独立于提示词、模板、字体和素材的资源目录及离线包索引；不改变应用更新的 stable/latest。
+
+## 发布分支和下载版本标签
+
+组件下载地址固定到 Git tag。仅执行普通 `git push` 推送 `master` 不会上传本地 tag，接口会返回 `404 Commit Not Found`。必须同时推送组件提交和对应标签。
+
+在狐文主项目根目录执行以下入口；它会先核对标签里的四个包与清单摘要，再原子推送当前分支和指定标签，并读取远端确认标签指向：
+
+```powershell
+node content-workbench/web/scripts/publish-web-engine-release.mjs wendao-ai-prompt-market web-engines-20261207-v1 --apply
+```
+
+去掉 `--apply` 只检查，不推送。已发布标签不移动、不强推；修订包时创建新目录和新标签。当前版本也可直接在本仓库执行 `git push --atomic origin master refs/tags/web-engines-20261207-v1`。
