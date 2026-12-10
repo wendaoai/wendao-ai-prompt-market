@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "tag": "web-engines-app-0.0.254",
+  "appVersion": "0.0.254",
+  "items": [
+    {
+      "id": "director-3d",
+      "version": "1.0.4",
+      "file": "director-3d-1.0.4.zip",
+      "bytes": 1119274,
+      "sha256": "057f0c573ecaf29182e19abcc8b60e364be2543e4bd19a32b16b1ac3f6c4ba74",
+      "urls": [
+        "https://api.gitcode.com/api/v5/repos/wendao-ai/wendao-ai-prompt-market/raw/components/web-engines/app-0.0.254/director-3d-1.0.4.zip?ref=web-engines-app-0.0.254"
+      ]
+    }
+  ]
+}
